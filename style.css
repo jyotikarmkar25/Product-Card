@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+body{
+    background-color: slategray;
+    text-align: center;
+}
+
+img{
+    width: 250px;
+}
+
+.card{
+    padding: 50px;
+    margin: 70px;
+    background-color: white;
+    border-radius: 30px;
+    cursor: pointer;
+
+}
+.card:hover{
+    box-shadow: 2px 4px 10px rgb(3, 35, 24);
+    transform: translateY(-2px);
+}
+.Add{
+    background-color: blue;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    border-radius: 20px;
+    
+}
+button:hover{
+    color: rgb(3, 35, 24);
+    background-color: rgb(1, 120, 168);
+   
+}
+
